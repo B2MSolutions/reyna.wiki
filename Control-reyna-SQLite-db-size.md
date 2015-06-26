@@ -21,7 +21,7 @@ i.e. if the number of messages in the storage is 1000 we need to take 20% of tha
 4. Check the storage size
 5. If the storage size is still bigger than the limit, repeat the process starting from step 1
 6. Stop
-7. If the total size removed from the storage is bigger than 1Mb, perform *vacuuming*
+7. Perform *vacuuming*
 
 **NOTE**
 Almost always the storage size after shrinking is less than 300Kb from the limit and therefore any further message insertion would trigger the removal of the oldest message with the same type as the message being inserted.
